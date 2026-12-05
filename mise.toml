@@ -5,4 +5,4 @@ auto_install = true
 
 [tools]
 prek="0.5.12"
-terraform = "1.17.2"
+terraform = "1.17.3"
